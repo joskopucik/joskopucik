@@ -33,3 +33,9 @@
   />
   <img src="https://ezekiel-gray.vercel.app/api/graph?username=joskopucik&theme=dark&t=1778195778245" alt="Activity Graph" />
 </picture>
+
+
+
+<picture> 
+  <img src="https://i.pinimg.com/736x/f1/7e/35/f17e357830b8af32e0ae58620802cc34.jpg" />
+</picture>
